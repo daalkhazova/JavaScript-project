@@ -5,15 +5,6 @@
 ## Структура проекта 
 Проект разделен на 3 независимые части:  
 
-JavaScript-project/
-├── native/
-│   └── .gitkeep
-├── with-infrastructure/
-│   └── .gitkeep
-├── framework/
-│   └── .gitkeep
-└── README.md
-
 ## 1. Native
 Описание будет добавлено позже.  
 
@@ -36,7 +27,7 @@ JavaScript-project/
 
 ## Framework
 
-Инструкция по запуску: будет добавлена.
+##  Инструкция по запуску: будет добавлена.
 
 Открытые вопросы ❓
 
