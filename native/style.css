@@ -13,7 +13,6 @@ body{
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background-color: transparent;
     background: url("christmasback.jpg") no-repeat;
     background-size: cover;
     background-position: center;
@@ -168,10 +167,8 @@ footer a:hover{
 .wrapper .btn{
     width: 100%;
     height: 45px;
-    background: white;
     outline: none;
     border-radius: 40px;
-    box-shadow: 0 0 10px rgba(0, 0, 0 .1);
     cursor: pointer;
     font-size: 16px;
     color: #ffd700;
@@ -244,3 +241,21 @@ footer a:hover{
         background-position: 50px 250px; /* Снег падает вниз с легким сдвигом вправо */
     }
 }
+
+
+#message {
+    margin: 15px 0;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    min-height: 20px;
+    overflow-wrap: anywhere;
+}
+
+#savedData {
+    margin-top: 15px;
+    font-size: 13px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
