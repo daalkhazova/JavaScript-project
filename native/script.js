@@ -91,7 +91,7 @@ loginForm.addEventListener("submit", (event) => {
         } else {
             sessionStorage.removeItem("userData");
 
-            const savedBlack = document.querySelector("#savedData");
+            const savedBlock = document.querySelector("#savedData");
 
             if (savedBlock) {
                 savedBlock.remove();
