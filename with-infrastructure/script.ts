@@ -25,12 +25,12 @@ const phonePattern: RegExp = /^\+?[0-9\s()-]{10,20}$/;
 const passwordPattern: RegExp = /^(?=.*[A-Za-z])(?=.*\d).{8,}$/;
 
 // Функция для проверки логина
-function validateLogin(login: string): boolean {
+export function validateLogin(login: string): boolean {
     return emailPattern.test(login) || phonePattern.test(login);
 }
 
 // Функция для проверки пароля
-function validatePassword(password: string): boolean {
+export function validatePassword(password: string): boolean {
     return passwordPattern.test(password);
 }
 
