@@ -14,7 +14,7 @@ export function App() {
 
       <footer className="footer">
         <address>© 2026 Учебный новогодний проект. Сделано с любовью и мандаринами 🍊.</address>
-        <a href="https://github.com" target="_blank" rel="noreferrer">
+        <a href="https://github.com/daalkhazova/JavaScript-project.git" target="_blank" rel="noreferrer">
           Мой репозиторий
         </a>
       </footer>
